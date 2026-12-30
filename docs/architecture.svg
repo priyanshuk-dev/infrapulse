@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1100" height="560" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Subtle Dot Grid -->
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#E2E8F0" />
+  </pattern>
+  <rect width="1100" height="560" rx="12" fill="url(#dots)" opacity="0.6" />
+
+  <!-- Title Header -->
+  <text x="40" y="42" font-size="18" font-weight="700" fill="#0F172A">InfraPulse — System Architecture</text>
+  <text x="40" y="64" font-size="12.5" fill="#64748B">AI-Powered Urban Infrastructure Inspection, Risk Mapping &amp; Alerting Platform</text>
+
+  <!-- CLIENT LAYER -->
+  <rect x="40" y="92" width="440" height="425" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6 4" />
+  <text x="58" y="118" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#475569">FRONTEND — REACT 19 + VITE + TAILWIND V4</text>
+
+  <!-- Landing & Auth -->
+  <rect x="64" y="140" width="180" height="74" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="76" y="152" width="10" height="10" rx="2" fill="#3B82F6" />
+  <text x="94" y="162" font-size="13" font-weight="700" fill="#0F172A">Landing &amp; OTP Auth</text>
+  <text x="76" y="182" font-size="11" fill="#64748B">LandingPage, LoginPage</text>
+  <text x="76" y="198" font-size="11" fill="#64748B">RoleContext &amp; ThemeContext</text>
+
+  <!-- Dashboard Modules -->
+  <rect x="272" y="140" width="184" height="74" rx="8" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="284" y="152" width="10" height="10" rx="2" fill="#6366F1" />
+  <text x="302" y="162" font-size="13" font-weight="700" fill="#0F172A">Dashboard Views</text>
+  <text x="284" y="182" font-size="11" fill="#64748B">Overview, Roads, Water</text>
+  <text x="284" y="198" font-size="11" fill="#64748B">Alerts, Reports, Profile</text>
+
+  <!-- Geospatial Heatmap -->
+  <rect x="64" y="246" width="180" height="82" rx="8" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="76" y="258" width="10" height="10" rx="2" fill="#10B981" />
+  <text x="94" y="268" font-size="13" font-weight="700" fill="#0F172A">Risk Heatmap</text>
+  <text x="76" y="288" font-size="11" fill="#64748B">Leaflet + leaflet.heat</text>
+  <text x="76" y="304" font-size="11" fill="#64748B">AssetModal &amp; RiskBadge</text>
+  <text x="76" y="318" font-size="10.5" fill="#059669">Interactive Geo-Markers</text>
+
+  <!-- AI Inspection UI -->
+  <rect x="272" y="246" width="184" height="82" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="284" y="258" width="10" height="10" rx="2" fill="#8B5CF6" />
+  <text x="302" y="268" font-size="13" font-weight="700" fill="#0F172A">AI Vision Scanner</text>
+  <text x="284" y="288" font-size="11" fill="#64748B">AIAnalysis + PixelScanner</text>
+  <text x="284" y="304" font-size="11" fill="#64748B">Image Upload &amp; Telemetry</text>
+  <text x="284" y="318" font-size="10.5" fill="#7C3AED">Recharts Analytics</text>
+
+  <!-- Client AI Service -->
+  <rect x="64" y="366" width="392" height="122" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)" />
+  <text x="80" y="390" font-size="13" font-weight="700" fill="#0F172A">Client Service &amp; Data Layer</text>
+  <text x="80" y="410" font-size="11.5" fill="#475569">• src/services/aiVision.js — Routes inspection payloads to /api/analyze</text>
+  <text x="80" y="430" font-size="11.5" fill="#475569">• src/services/geminiVision.js — Model discovery &amp; client fallback</text>
+  <text x="80" y="450" font-size="11.5" fill="#475569">• src/data/mockData.js — Civic asset inventory, telemetry &amp; incidents</text>
+  <text x="80" y="470" font-size="11" fill="#64748B">Protected by React Router v7 + Framer Motion transitions</text>
+
+  <!-- BACKEND LAYER -->
+  <rect x="524" y="92" width="276" height="425" rx="12" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5" stroke-dasharray="6 4" />
+  <text x="542" y="118" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#92400E">BACKEND — EXPRESS 5 (PORT 3001)</text>
+
+  <!-- Express Server Box -->
+  <rect x="546" y="140" width="232" height="84" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="558" y="152" width="10" height="10" rx="2" fill="#D97706" />
+  <text x="576" y="162" font-size="13" font-weight="700" fill="#0F172A">POST /api/auth/send-otp</text>
+  <text x="558" y="182" font-size="11" fill="#64748B">Generates 6-digit OTP</text>
+  <text x="558" y="198" font-size="11" fill="#64748B">In-memory TTL store (5m)</text>
+  <text x="558" y="213" font-size="10.5" fill="#B45309">POST /api/auth/verify-otp</text>
+
+  <!-- Analyze Endpoint -->
+  <rect x="546" y="256" width="232" height="96" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="558" y="268" width="10" height="10" rx="2" fill="#D97706" />
+  <text x="576" y="278" font-size="13" font-weight="700" fill="#0F172A">POST /api/analyze</text>
+  <text x="558" y="298" font-size="11" fill="#64748B">Receives base64 image</text>
+  <text x="558" y="314" font-size="11" fill="#64748B">Structured civic defect prompt</text>
+  <text x="558" y="330" font-size="11" fill="#64748B">Returns severity &amp; repair JSON</text>
+
+  <!-- CORS & Env -->
+  <rect x="546" y="384" width="232" height="104" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#shadow)" />
+  <text x="562" y="408" font-size="12.5" font-weight="700" fill="#0F172A">Security &amp; Runtime</text>
+  <text x="562" y="428" font-size="11" fill="#475569">• dotenv (.env API keys)</text>
+  <text x="562" y="446" font-size="11" fill="#475569">• CORS middleware</text>
+  <text x="562" y="464" font-size="11" fill="#475569">• concurrently (Vite + Express)</text>
+
+  <!-- EXTERNAL SERVICES -->
+  <rect x="844" y="92" width="216" height="425" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5" stroke-dasharray="6 4" />
+  <text x="862" y="118" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#166534">EXTERNAL PROVIDERS</text>
+
+  <!-- Nodemailer / Gmail -->
+  <rect x="864" y="140" width="176" height="90" rx="8" fill="#FFFFFF" stroke="#34D399" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="876" y="152" width="10" height="10" rx="2" fill="#10B981" />
+  <text x="894" y="162" font-size="13" font-weight="700" fill="#0F172A">Gmail SMTP</text>
+  <text x="876" y="182" font-size="11" fill="#64748B">Nodemailer transport</text>
+  <text x="876" y="198" font-size="11" fill="#64748B">Delivers verification OTP</text>
+  <text x="876" y="214" font-size="10.5" fill="#059669">EMAIL_USER / PASS</text>
+
+  <!-- Groq / xAI Vision -->
+  <rect x="864" y="256" width="176" height="104" rx="8" fill="#FFFFFF" stroke="#A78BFA" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="876" y="268" width="10" height="10" rx="2" fill="#8B5CF6" />
+  <text x="894" y="278" font-size="13" font-weight="700" fill="#0F172A">Vision LLM API</text>
+  <text x="876" y="298" font-size="11" fill="#64748B">Groq Llama 4 Maverick</text>
+  <text x="876" y="314" font-size="11" fill="#64748B">or xAI Grok-2-Vision</text>
+  <text x="876" y="332" font-size="10.5" fill="#7C3AED">Crack, leak &amp; hazard</text>
+  <text x="876" y="346" font-size="10.5" fill="#7C3AED">classification</text>
+
+  <!-- Gemini Client Fallback -->
+  <rect x="864" y="388" width="176" height="100" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5" filter="url(#shadow)" />
+  <rect x="876" y="400" width="10" height="10" rx="2" fill="#3B82F6" />
+  <text x="894" y="410" font-size="13" font-weight="700" fill="#0F172A">Gemini Vision</text>
+  <text x="876" y="430" font-size="11" fill="#64748B">Google GenAI endpoint</text>
+  <text x="876" y="446" font-size="11" fill="#64748B">Direct client fallback</text>
+  <text x="876" y="464" font-size="10.5" fill="#2563EB">Model auto-discovery</text>
+
+  <!-- ARROWS -->
+  <!-- Auth -> Express OTP -->
+  <path d="M 244 177 L 260 177 L 260 128 L 512 128 L 512 177 L 542 177" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)" />
+  <!-- AI Scanner -> Client Service -->
+  <path d="M 364 328 L 364 362" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)" />
+  <!-- Client Service -> /api/analyze -->
+  <path d="M 456 410 L 500 410 L 500 304 L 542 304" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)" />
+  <!-- Client Service -> Gemini Vision -->
+  <path d="M 456 498 L 818 498 L 818 438 L 860 438" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow)" />
+  <!-- Express OTP -> Gmail SMTP -->
+  <path d="M 778 182 L 860 182" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)" />
+  <!-- Express Analyze -> Vision LLM API -->
+  <path d="M 778 304 L 860 304" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)" />
+</svg>
